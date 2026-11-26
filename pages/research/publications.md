@@ -21,6 +21,10 @@ in chronological order (newest first)
 
 
 
+- *EGQCA Code: automated high-throughput thermodynamic modeling of solid solutions*\
+D. Spath, L. Wibmer, K. Bozier, R. Meyer, E. Kogler, E. Madeddu, C. J. Pickard, M. Aichhorn, S. Di Cataldo, L. T. F. Eleno, **C. Heil**, and P. N. Ferreira\
+[**arXiv:2611.34551 cond-mat.mtrl-sci**](https://arxiv.org/abs/2611.34551)
+
 - *Yttrium Superhydrides Revisited: Advanced Experimental and Theoretical Studies of YH<sub>6</sub>, YH<sub>9</sub> and YH<sub>10</sub>*\
 D. V. Semenok, P. N. Ferreira, D. Zhou, F. Jöbstl, A. V. Sadakov, K. S. Pervakov, B. I. Massalimov, T. Helm, R. Akashi, V. M. Pudalov, V. V. Struzhkin, **C. Heil**, and I. A. Troyan\
 [**arXiv:2608.11428 cond-mat.supr-con**](https://arxiv.org/abs/2608.11428)
