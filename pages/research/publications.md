@@ -33,10 +33,6 @@ D. V. Semenok, P. N. Ferreira, D. Zhou, F. Jöbstl, A. V. Sadakov, K. S. Pervako
 L. Wibmer, C. Ostendorf, D. Spath, **C. Heil**, P. N. Ferreira, and M. Aichhorn\
 [**arXiv:2607.07067 cond-mat.str-el**](https://arxiv.org/abs/2607.07067)
 
-- *Anharmonic lattice dynamics and superconductivity in strained bulk and surface niobium*\
-M. R. Sahoo, R. Lucrezi, P. N. Ferreira, C.-N. Tsai, M. Julian, R. P. Prasankumar, M. I. Hussein, and **C. Heil**\
-[**Phys. Rev. B 114**, 254508 (2026), doi:10.1103/tn2d-vjy1](https://doi.org/10.1103/tn2d-vjy1)
-
 - *Ultrafast dynamics and light-induced superconductivity from first principles*\
 A. Simon, J. Shi, E. Kogler, R. Foster, D. Spath, E. Batson, P. N. Ferreira, M. Sahoo, R. Prasankumar, P. D. Keathley, K. K. Berggren, and **C. Heil**\
 [**arXiv:2603.18182 cond-mat.supr-con**](https://arxiv.org/abs/2603.18182)
@@ -56,6 +52,10 @@ S. Sinha, W. Lu, M. F. Hansen, M. J. Hutcheon, T. W. Bontke, L. J. Conway, K. Do
 - *Superconducting gap in covalent bismuth dihydride BiH<sub>2</sub> under extreme conditions*\
 J. Guo, D. V. Semenok, I. A. Troyan, P. N. Ferreira, D. Zhou, Y. Wang, Y. Chen, S. Chen, K. Zhang, X. Wu, S. Luther, T. Helm, A. V. Sadakov, A. T. Daniyarhodzhaev, A. S. Usoltsev, L. A. Morgun, V. M. Pudalov, **C. Heil**, V. V. Struzhkin, and X. Huang\
 [**arXiv:2505.12062 cond-mat.supr-con**](https://arxiv.org/abs/2505.12062)
+
+- *Anharmonic lattice dynamics and superconductivity in strained bulk and surface niobium*\
+M. R. Sahoo, R. Lucrezi, P. N. Ferreira, C.-N. Tsai, M. Julian, R. P. Prasankumar, M. I. Hussein, and **C. Heil**\
+[**Phys. Rev. B 114**, 254508 (2026), doi:10.1103/tn2d-vjy1](https://doi.org/10.1103/tn2d-vjy1)
 
 - *First-principles evidence for conventional superconductivity in a quasicrystal approximant*\
 P. N. Ferreira, R. Lucrezi, S. Lee, L. Nathwani, M. Julian, R. P. Prasankumar, W. E. Pickett, C. J. Pickard, P. Kim, and **C. Heil**\
