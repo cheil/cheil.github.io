@@ -21,6 +21,10 @@ in chronological order (newest first)
 
 
 
+- *T<sub>c</sub> from real space: first-principles electron–phonon superconductivity in FHI-aims*\
+C. L. Box, P. N. Ferreira, E. Kogler, R. J. Maurer, and **C. Heil**\
+[**arXiv:2612.37390 cond-mat.supr-con**](https://arxiv.org/abs/2612.37390)
+
 - *EGQCA Code: automated high-throughput thermodynamic modeling of solid solutions*\
 D. Spath, L. Wibmer, K. Bozier, R. Meyer, E. Kogler, E. Madeddu, C. J. Pickard, M. Aichhorn, S. Di Cataldo, L. T. F. Eleno, **C. Heil**, and P. N. Ferreira\
 [**arXiv:2611.34551 cond-mat.mtrl-sci**](https://arxiv.org/abs/2611.34551)
